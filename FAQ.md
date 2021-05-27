@@ -13,4 +13,5 @@ My goal is to have as many of the orginal features as possible in this version t
 Here is a list of the features which are still missing from the orginal and the reason why they are not added yet:
 * Malfunctional avionics, the orginal script was a odd workaround, will be added once I know how to implement it better
 * Fallout, fallout is hard to model correctly, I did not really like the solution I used in the orginal, again it might be added once I find a satisfying solution
+* Air mode, air mode was already experimental in the orginal, it did not serve any real prupose
 * ACE Medical Compatability, will be added in the next update, the script has some basics for compatability already included, I just have to tweak the damage values correctly 
