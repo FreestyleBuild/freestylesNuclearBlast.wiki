@@ -10,7 +10,7 @@ If you want to see the script in action feel free to try my small demo mission [
 
 ## License
 
-<a rel="license" href="https://www.bohemia.net/community/licenses/arma-public-license-share-alike" target="_blank" ><img src="https://data.bistudio.com/images/license/APL-SA.png" ><br>This work is licensed under the Public License Share Alike</a>
+<a rel="license" href="https://www.bohemia.net/community/licenses/arma-public-license-share-alike" target="_blank" ><img src="https://data.bistudio.com/images/license/APL-SA.png" ><br>This work is licensed under the Arma Public License Share Alike</a>
 
 You are free to use my script in your missions or mods as long as you credit my by mentioning my name (Freestyle_Build) and adding a link to this repository (https://github.com/FreestyleBuild/freestylesNuclearBlast).
 
