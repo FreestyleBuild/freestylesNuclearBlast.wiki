@@ -1,4 +1,4 @@
-# Welcome to the Freestyle's Nuclear Blast wiki!
+# Welcome to Freestyle's Nuclear Blast wiki!
 
 Freestyle's Nuclear Blast is the complete rework and successor of my orginal [Realistic Nuke script](https://github.com/FreestyleBuild/A3-realistic-nuke).
 
