@@ -35,4 +35,4 @@ Upon detonation a crater is generated on the ground, its size varies with the ex
 The explosion will cause buildings in the blast area to catch fire. This is done by a simple custom fire script. The fires do not spread but they can burn for up to 5 minutes and will damage units close to them.
 
 ##  Customizing the effects
-Most effects of the script can be toggled individually by passing the correct arguments to the script, see LINK_TO_USAGE_HERE for instructions on how to do this. This allows you to customize the blast for different purposes without having to change the script itself. If is for example possible to create a detonation with only the visual effects, without visual at all.
+Most effects of the script can be toggled individually by passing the correct arguments to the script, see [this page](https://github.com/FreestyleBuild/freestylesNuclearBlast/wiki/Installation-and-Usage) for instructions on how to do this. This allows you to customize the blast for different purposes without having to change the script itself. If is for example possible to create a detonation with only the visual effects, without visual at all.
