@@ -18,4 +18,21 @@ The three stages of the blast wave which are simulated consist of:
 * 20 psi overpressure, absolutely deadly, leveling every building
 * 5 psi overpressure, often lethal, many buidlings collapse
 * 1 psi overpressure, not lethal but dangerous, buildings are damaged
-The 5 psi and 1 psi blast waves now also include a ragdolling effect, throwing people and vehicles (5 psi only) away from the blast.  
+The 5 psi and 1 psi blast waves now also include a ragdolling effect, throwing people and vehicles (5 psi only) away from the blast. 
+
+## Thermal and nuclear radiation
+The initial detonation realeses a good amount of energy as direct radiation, of both thermal and nuclear kind. Depending on a units exposure to those effects different amounts of damage ar applied. Exposure is measured via line-of-sight between a unit and the blast origin, obsruction in this line will reduce the effects.
+Thermal radiation deals a small amount of damage directly to the affected units, the nuclear one deals its damage over a course of 5 minutes. Players who are irrdatied will also see some UI postprocess effects while affected.
+
+## Visual effects
+Viusal effects include mushroom clouds, flashed of light, a fireball, smoke pillars errupting form the initial explosion, condensations rings forming in the sky and a wave of dust travelling along the shockwave. 
+The size and amount of this effects is depended on the explosions yield and in some cases on the enviroment (condensation rings only form with enough humidity, either rain of fog). Similar to the orignal script smaller detonation (below 2.5 kT) do not form full mushroom clouds.
+
+## Crater generation
+Upon detonation a crater is generated on the ground, its size varies with the explosive yield. Contrary to the orginal script the crater is not filled with debris or dirt decals. This provides a vast performance increase, specially with larger explosions. 
+
+## Fires
+The explosion will cause buildings in the blast area to catch fire. This is done by a simple custom fire script. The fires do not spread but they can burn for up to 5 minutes and will damage units close to them.
+
+##  Customizing the effects
+Most effects of the script can be toggled individually by passing the correct arguments to the script, see LINK_TO_USAGE_HERE for instructions on how to do this. This allows you to customize the blast for different purposes without having to change the script itself. If is for example possible to create a detonation with only the visual effects, without visual at all.
