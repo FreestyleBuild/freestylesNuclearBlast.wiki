@@ -1,0 +1,16 @@
+# Frequntly asked questions
+
+I will add question asked about the script to this page. The first question are some that I came up with my self.
+
+### What is this?
+
+Freestyle's Nuclear Blast is a complete rewrite of my original [Realistic Nukes scrip](https://github.com/FreestyleBuild/A3-realistic-nuke). The aim of this project is to recreate the functionality of the original script while increasing performance and modifiability and simultaniously decrease bugs.
+
+
+### Will all features of the orginal be included in this version? / Why is feature X missing?
+
+My goal is to have as many of the orginal features as possible in this version too. However it is important for me, that the script keeps performing well and that no bugs are introduced. Therefore some features might take longer until they are added or might even be ommited for until I found a good way to implement them.
+Here is a list of the features which are still missing from the orginal and the reason why they are not added yet:
+* Malfunctional avionics, the orginal script was a odd workaround, will be added once I know how to implement it better
+* Fallout, fallout is hard to model correctly, I did not really like the solution I used in the orginal, again it might be added once I find a satisfying solution
+* ACE Medical Compatability, will be added in the next update, the script has some basics for compatability already included, I just have to tweak the damage values correctly 
