@@ -3,7 +3,7 @@
 This is a small set of instructions of how to install the script to your mission.
 
 ### 1. Download the script
-Either clone this repository, download it as zip or downlod the lates [release](https://github.com/FreestyleBuild/freestylesNuclearBlast/releases) (recommended). Once you downloaded the script unpack it and renname the main directory to `freestylesNuclearBlast`. This directory should contain everything else (including `cfgFunction.hpp`).
+Either clone this repository, download it as zip or downlod the latest [release](https://github.com/FreestyleBuild/freestylesNuclearBlast/releases) (recommended). Once you downloaded the script unpack it and renname the main directory to `freestylesNuclearBlast`. This directory should contain everything else (including `cfgFunction.hpp`).
 
 ### 2. Move the script directory into your mission
 Now open your mission's directory and move or copy the `freestylesNuclearBlast` directory into it. 
