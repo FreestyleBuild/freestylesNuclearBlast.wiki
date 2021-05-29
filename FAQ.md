@@ -15,3 +15,11 @@ Here is a list of the features which are still missing from the orginal and the 
 * Fallout, fallout is hard to model correctly, I did not really like the solution I used in the orginal, again it might be added once I find a satisfying solution
 * Air mode, air mode was already experimental in the orginal, it did not serve any real prupose
 * ACE Medical Compatability, will be added in the next update, the script has some basics for compatability already included, I just have to tweak the damage values correctly 
+
+### Will there be a mod version of this?
+
+At the moment I will focus on the script. I might create a mod version later on, but won't make any promises.
+
+### Can I use or edit this script for my own mission or mod?
+
+Yes, of course! I licensed this script under the <a rel="license" href="https://www.bohemia.net/community/licenses/arma-public-license" target="_blank" > Arma Public License</a>. You are only required to credit me, mentioning my name (Freestyle_Build) and linking to this repository is sufficient.
