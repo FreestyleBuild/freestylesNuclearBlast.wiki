@@ -4,7 +4,7 @@ I will add question asked about the script to this page. The first question are 
 
 ### What is this?
 
-Freestyle's Nuclear Blast is a complete rewrite of my original [Realistic Nukes scrip](https://github.com/FreestyleBuild/A3-realistic-nuke). The aim of this project is to recreate the functionality of the original script while increasing performance and modifiability and simultaniously decrease bugs.
+Freestyle's Nuclear Blast is a complete rewrite of my original [Realistic Nukes script](https://github.com/FreestyleBuild/A3-realistic-nuke). The aim of this project is to recreate the functionality of the original script while increasing performance and modifiability and simultaniously decrease bugs.
 
 
 ### Will all features of the orginal be included in this version? / Why is feature X missing?
