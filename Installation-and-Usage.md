@@ -99,4 +99,4 @@ Blowing up bob without any visual effect:
 
 Blowing up bob with only visual and no damage (except fires to 20 % of the possible buildings):
 
-    [getPosASL bob, 25, false, [false, false, flase, true, true, true, true, true, true, true], 0.2]
+    [getPosASL bob, 25, false, [false, false, false, true, true, true, true, true, true, true], 0.2]
