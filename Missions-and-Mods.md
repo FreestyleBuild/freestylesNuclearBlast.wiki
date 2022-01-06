@@ -3,3 +3,7 @@ This page will contain a list of missions and mods which use this script. Feel f
 ## Missions
 
 * [Blastproof](https://steamcommunity.com/sharedfiles/filedetails/?id=2499467571) by Freestyle_Build, a demo mission to show the script in action
+
+## Mods
+
+* [Fire Support Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2699465073) by Phenosi and Panda, a mod adding different new fire support option for Zeus, including a nuclear strike
