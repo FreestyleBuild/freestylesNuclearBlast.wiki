@@ -1,4 +1,4 @@
-This page will contains a list of missions and mods which use this script. Feel free to create your own missions and mods using the script, and message me if you want to be listed here!
+This page will contain a list of missions and mods which use this script. Feel free to create your own missions and mods using the script, and message me if you want them to be listed here!
 
 ## Missions
 
