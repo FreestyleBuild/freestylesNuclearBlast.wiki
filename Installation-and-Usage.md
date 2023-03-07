@@ -64,6 +64,7 @@ The blast is initiated using the `freestylesNuclearBlast_fnc_initBlast` function
 > **9** - mushroom cloud
 
 **4** - number, fire propability (form 0 to 1), use -1 to disable, default: 0.1
+**5** - number, duration of radiation zone around blast area in minutes, -1 to disable, default: -1
 
 ## Examples
 
@@ -100,3 +101,7 @@ Blowing up bob without any visual effect:
 Blowing up bob with only visual and no damage (except fires to 20 % of the possible buildings):
 
     [getPosASL bob, 25, false, [false, false, false, true, true, true, true, true, true, true], 0.2]
+
+Blowing up bob with only visual and no damage (except fires to 20 % of the possible buildings) and 5 minutes radioation:
+
+    [getPosASL bob, 25, false, [false, false, false, true, true, true, true, true, true, true], 0.2, 5]
