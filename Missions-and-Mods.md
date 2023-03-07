@@ -1,7 +1,7 @@
 This page will contain a list of missions and mods which use this script. Feel free to create your own missions and mods using the script, and message me if you want them to be listed here!
 
 ## Missions
-
+* [Freestyle's Nuclear Blast Demo Mission](https://steamcommunity.com/sharedfiles/filedetails/?id=2942772515) by Freestyle_Buid, a mission which allows you to to test different settings
 * [Blastproof](https://steamcommunity.com/sharedfiles/filedetails/?id=2499467571) by Freestyle_Build, a demo mission to show the script in action
 
 ## Mods
