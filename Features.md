@@ -6,7 +6,7 @@
 * visual effects including: a fireball, condensation rings, a mushroom cloud, smoke pillars, a dustwave
 * crater generation, with vastly improved performance
 * burning buildings in the blast area
-* huge customizability, easily toggle various effects on or of
+* huge customizability, easily toggle various effects on or off
 
 # Features in detail
 
@@ -33,6 +33,9 @@ Upon detonation a crater is generated on the ground, its size varies with the ex
 
 ## Fires
 The explosion will cause buildings in the blast area to catch fire. This is done by a simple custom fire script. The fires do not spread but they can burn for up to 5 minutes and will damage units close to them.
+
+## Radiation Zone
+Around the blast zone radiation is created. Units which enter the zone are irradiated, even after the explosion. The duration of this zone can be modified. The zone is partitioned into two parts: the outer zone applies medium damage to units, it extends up to 2 times the radius of the fireball. Wihtin the crater lies the inner zone, dealing more the twice as much damage as the outer one. The damage is applied over time, which means that units which were exposed to too much radiation will be damaged even after leaing the immediate zone.
 
 ##  Customizing the effects
 Most effects of the script can be toggled individually by passing the correct arguments to the script, see [this page](https://github.com/FreestyleBuild/freestylesNuclearBlast/wiki/Installation-and-Usage) for instructions on how to do this. This allows you to customize the blast for different purposes without having to change the script itself. If is for example possible to create a detonation with only the visual effects, without visual at all.
