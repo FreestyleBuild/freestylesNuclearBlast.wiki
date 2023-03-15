@@ -19,6 +19,7 @@ Here is a list of the features which are still missing from the orginal and the 
 ### Will there be a mod version of this?
 
 At the moment I will focus on the script. I might create a mod version later on, but won't make any promises.
+Yes, it is available now: [Freestyles Nuclear Bombs](https://steamcommunity.com/sharedfiles/filedetails/?id=2947024587)
 
 ### Can I use or edit this script for my own mission or mod?
 
