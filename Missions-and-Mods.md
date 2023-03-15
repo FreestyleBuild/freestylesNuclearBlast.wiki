@@ -7,3 +7,4 @@ This page will contain a list of missions and mods which use this script. Feel f
 ## Mods
 
 * [Fire Support Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2699465073) by Phenosi and Panda, a mod adding different new fire support option for Zeus, including a nuclear strike
+* [Freestyles Nuclear Bombs](https://steamcommunity.com/sharedfiles/filedetails/?id=2947024587) by Freestyle_Build, a mod adding bombs and modules using this script
